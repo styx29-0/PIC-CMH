@@ -1,0 +1,7 @@
+checkpoints
+logs/*.log
+result/*.csv
+*.log
+
+# pycache
+__pycache__
